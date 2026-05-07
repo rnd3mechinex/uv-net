@@ -1,0 +1,370 @@
+{
+    "body": {
+        "faces": [
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -1.0,
+                    "zmin": -1.0,
+                    "xmax": -1.0,
+                    "ymax": 1.0,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": 1.0,
+                    "zmin": -1.0,
+                    "xmax": 1.0,
+                    "ymax": 1.0,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": 0.3772815989084002,
+                    "zmin": -0.4290744294812,
+                    "xmax": 0.7300149320314,
+                    "ymax": 1.0,
+                    "zmax": -0.4290744294812
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": 0.3772815989084002,
+                    "zmin": -1.0,
+                    "xmax": 0.7300149320314,
+                    "ymax": 0.3772815989084002,
+                    "zmax": -0.4290744294812
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -1.0,
+                    "zmin": -1.0,
+                    "xmax": 1.0,
+                    "ymax": 1.0,
+                    "zmax": -1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -0.3999999999999999,
+                    "zmin": -1.0,
+                    "xmax": 0.6378321132056002,
+                    "ymax": -0.3999999999999999,
+                    "zmax": -0.13082943855819996
+                },
+                "segment": {
+                    "name": "triangular_pocket",
+                    "index": 12
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -0.8,
+                    "zmin": -0.13082943855819996,
+                    "xmax": 0.6378321132056002,
+                    "ymax": -0.3999999999999999,
+                    "zmax": -0.13082943855819996
+                },
+                "segment": {
+                    "name": "triangular_pocket",
+                    "index": 12
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -0.8,
+                    "zmin": -1.0,
+                    "xmax": 0.6378321132056002,
+                    "ymax": -0.8,
+                    "zmax": -0.13082943855819996
+                },
+                "segment": {
+                    "name": "triangular_pocket",
+                    "index": 12
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -1.0,
+                    "zmin": -1.0,
+                    "xmax": 1.0,
+                    "ymax": -1.0,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -1.0,
+                    "ymin": -1.0,
+                    "zmin": 1.0,
+                    "xmax": 1.0,
+                    "ymax": 1.0,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 1.0,
+                    "ymin": -1.0,
+                    "zmin": -1.0,
+                    "xmax": 1.0,
+                    "ymax": 1.0,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "stock",
+                    "index": 15
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.7300149320314,
+                    "ymin": 0.3772815989084002,
+                    "zmin": -1.0,
+                    "xmax": 0.7300149320314,
+                    "ymax": 1.0,
+                    "zmax": -0.4290744294812
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -0.7531686677916,
+                    "ymin": -0.3507964466333999,
+                    "zmin": -0.21715479359199997,
+                    "xmax": -0.7531686677916,
+                    "ymax": 1.0,
+                    "zmax": 0.6972498727526
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -0.7531686677916001,
+                    "ymin": -0.3507964466333999,
+                    "zmin": -0.21715479359199997,
+                    "xmax": -0.01892114621719998,
+                    "ymax": 1.0,
+                    "zmax": -0.21715479359199997
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -0.7531686677916,
+                    "ymin": -0.3507964466333999,
+                    "zmin": 0.6972498727526,
+                    "xmax": -0.01892114621719998,
+                    "ymax": 1.0,
+                    "zmax": 0.6972498727526
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -0.01892114621719998,
+                    "ymin": -0.3507964466333999,
+                    "zmin": -0.21715479359199997,
+                    "xmax": -0.01892114621719998,
+                    "ymax": 1.0,
+                    "zmax": 0.6972498727526
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.6378321132056002,
+                    "ymin": -0.8,
+                    "zmin": -1.0,
+                    "xmax": 0.6378321132056002,
+                    "ymax": -0.3999999999999999,
+                    "zmax": -0.13082943855819996
+                },
+                "segment": {
+                    "name": "triangular_pocket",
+                    "index": 12
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.19219797474180012,
+                    "ymin": -1.0,
+                    "zmin": 0.3311346357874001,
+                    "xmax": 1.0,
+                    "ymax": 0.1901258578952001,
+                    "zmax": 0.3311346357874001
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.19219797474180012,
+                    "ymin": -1.0,
+                    "zmin": 0.3311346357874001,
+                    "xmax": 0.19219797474180012,
+                    "ymax": 0.1901258578952001,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.19219797474180012,
+                    "ymin": 0.1901258578952001,
+                    "zmin": 0.3311346357874001,
+                    "xmax": 1.0,
+                    "ymax": 0.1901258578952001,
+                    "zmax": 1.0
+                },
+                "segment": {
+                    "name": "chamfer",
+                    "index": 14
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.2710746977370002,
+                    "ymin": 0.40000000000000038,
+                    "zmin": 0.0,
+                    "xmax": 1.0,
+                    "ymax": 0.40000000000000038,
+                    "zmax": 0.40000000000000038
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.2710746977370002,
+                    "ymin": 0.40000000000000016,
+                    "zmin": 0.40000000000000038,
+                    "xmax": 1.0,
+                    "ymax": 0.8,
+                    "zmax": 0.40000000000000038
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.2710746977370002,
+                    "ymin": 0.40000000000000038,
+                    "zmin": 0.0,
+                    "xmax": 1.0,
+                    "ymax": 0.8,
+                    "zmax": 0.0
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.2710746977370002,
+                    "ymin": 0.8,
+                    "zmin": 0.0,
+                    "xmax": 1.0,
+                    "ymax": 0.8,
+                    "zmax": 0.40000000000000038
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": -0.7531686677916001,
+                    "ymin": -0.3507964466333999,
+                    "zmin": -0.21715479359199997,
+                    "xmax": -0.01892114621719998,
+                    "ymax": -0.3507964466333999,
+                    "zmax": 0.6972498727526
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            },
+            {
+                "bbox": {
+                    "xmin": 0.2710746977370002,
+                    "ymin": 0.40000000000000016,
+                    "zmin": 0.0,
+                    "xmax": 0.2710746977370002,
+                    "ymax": 0.8,
+                    "zmax": 0.40000000000000038
+                },
+                "segment": {
+                    "name": "rectangular_blind_slot",
+                    "index": 10
+                }
+            }
+        ]
+    }
+}

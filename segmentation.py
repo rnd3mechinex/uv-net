@@ -10,7 +10,12 @@ from pytorch_lightning.utilities.seed import seed_everything
 from datasets.fusiongallery import FusionGalleryDataset
 from datasets.mfcad import MFCADDataset
 from uvnet.models import Segmentation
+import torch
+import pytorch_lightning as pl
+from pytorch_lightning.callbacks import ModelCheckpoint
 
+# This is the "Safe Globals" fix for PyTorch 2.6+
+torch.serialization.add_safe_globals([ModelCheckpoint])
 parser = argparse.ArgumentParser("UV-Net solid model face segmentation")
 parser.add_argument(
     "traintest", choices=("train", "test"), help="Whether to train or test"
@@ -84,7 +89,7 @@ elif args.dataset == "fusiongallery":
 
 if args.traintest == "train":
     # Train/val
-    seed_everything(workers=True)
+    seed_everything(42,workers=True)
     print(
         f"""
 -----------------------------------------------------------------------------------
